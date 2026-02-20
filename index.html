@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Ammu's Letter 🩷</title>
+
+<style>
+body{
+    margin:0;
+    background: linear-gradient(to right, #ffdde1, #ee9ca7);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    font-family: 'Segoe UI', sans-serif;
+    overflow:hidden;
+}
+
+/* Envelope */
+.envelope{
+    position:relative;
+    width:300px;
+    height:200px;
+    background:#fff;
+    border-radius:10px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    cursor:pointer;
+    transition:0.5s;
+}
+
+.envelope:before{
+    content:'';
+    position:absolute;
+    top:0;
+    left:0;
+    width:0;
+    height:0;
+    border-left:150px solid transparent;
+    border-right:150px solid transparent;
+    border-top:100px solid #ff8fa3;
+}
+
+/* Heart Button */
+.heart{
+    font-size:40px;
+    z-index:2;
+    animation: pulse 1s infinite;
+}
+
+@keyframes pulse{
+    0%{transform:scale(1);}
+    50%{transform:scale(1.2);}
+    100%{transform:scale(1);}
+}
+
+/* Letter */
+.letter{
+    position:absolute;
+    width:350px;
+    padding:25px;
+    background:white;
+    border-radius:15px;
+    box-shadow:0 15px 30px rgba(0,0,0,0.3);
+    display:none;
+    text-align:center;
+    animation: fadeIn 1s ease forwards;
+}
+
+/* Heart Border */
+.letter{
+    border:8px solid pink;
+    border-image: repeating-linear-gradient(
+        45deg,
+        pink 0 10px,
+        white 10px 20px
+    ) 10;
+}
+
+@keyframes fadeIn{
+    from{opacity:0; transform:scale(0.5);}
+    to{opacity:1; transform:scale(1);}
+}
+
+h2{
+    color:#ff4d6d;
+}
+</style>
+</head>
+
+<body>
+
+<div class="envelope" onclick="openLetter()">
+    <div class="heart">❤️</div>
+</div>
+
+<div class="letter" id="letter">
+    <h2>Ammu's Letter 🩷</h2>
+    <p>
+    Hiii sam 😌,<br><br>
+    Naa unna miss pannuven 🥲🫂 nalla thanni kudi , stay hydrated, 
+    odamba paathuko dear 💕 I'm counting down the days until we’re together again..<br><br>
+    So take care 😊 Eponalu call or msg pannu evlo distance la irunthalu 
+    namma innu strong ah irukanu. Enna pathi ethuvu worry pannikaatha 
+    naa good gurl ah irupen ☺<br><br>
+    Sariiii, Love you a lot and going to miss you 🥺🫂.
+    </p>
+</div>
+
+<script>
+function openLetter(){
+    document.querySelector('.envelope').style.display="none";
+    document.getElementById('letter').style.display="block";
+}
+</script>
+
+</body>
+</html>
